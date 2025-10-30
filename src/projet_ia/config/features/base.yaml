@@ -1,0 +1,10 @@
+selectors:
+  include:
+    - "team_*"
+    - "player_*"
+    - "delta_*"
+    - "ratio_*"
+  exclude:
+    - "LEAGUE"
+    - "TEAM_NAME"
+    - "PLAYER_NAME"

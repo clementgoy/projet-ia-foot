@@ -1,0 +1,22 @@
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  runs: experiments/runs
+  models: experiments/models
+
+features: features/base.yaml
+model: model/lgbm.yaml
+
+cv:
+  method: groupkfold
+  n_splits: 5
+  group_col: LEAGUE
+  shuffle: false
+  random_state: 42
+
+target: RESULT
+aux_target: GOAL_DIFF_HOME_AWAY
+
+inference:
+  output_csv: ${paths.runs}/predictions.csv
