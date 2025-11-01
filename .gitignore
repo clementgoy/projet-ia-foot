@@ -10,9 +10,8 @@ env/
 .mypy_cache/
 .pytest_cache/
 .ipynb_checkpoints/
-data/interim/
-data/processed/
-data/external/
+data/
+!data/**/.gitkeep
 experiments/models/
 experiments/runs/
 !data/**/.gitkeep
